@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Navigation in Jetpack Compose Codelab
 
 This folder contains the source code for the
@@ -21,3 +22,6 @@ See the License for the specific language governing permissions and
 limitations under the License.
 ```
 
+=======
+# NavigationCompose
+>>>>>>> c27faeedc6be936a728b721975244aaf663bb03e
